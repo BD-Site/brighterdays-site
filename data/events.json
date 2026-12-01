@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-11-25T23:24+00:00",
+  "fetched": "2026-12-01T03:20+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -251,6 +251,42 @@
       "title": "🦃 Thanksgiving Potluck",
       "when": "Thu, Nov 26th • 11:00 AM EST - Thu, Nov 26th • 4:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1014562"
+    },
+    {
+      "start": "2026-12-03T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1015273",
+      "title": "🎵 Carl August",
+      "when": "Thu, Dec 3rd • 6:00 PM EST - Thu, Dec 3rd • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1015273"
+    },
+    {
+      "start": "2026-12-04T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1015274",
+      "title": "🎵 Greg West & 🦀 Midway by the Sea",
+      "when": "Fri, Dec 4th • 6:00 PM EST - Fri, Dec 4th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1015274"
+    },
+    {
+      "start": "2026-12-06T10:00",
+      "trucks": [],
+      "musician": false,
+      "id": "1015276",
+      "title": "🧘‍♀️ Yoga & Beer",
+      "when": "Sun, Dec 6th • 10:00 AM EST - Sun, Dec 6th • 11:00 AM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1015276"
+    },
+    {
+      "start": "2026-12-09T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1015277",
+      "title": "🎤 BD Open Mic",
+      "when": "Wed, Dec 9th • 6:00 PM EST - Wed, Dec 9th • 9:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1015277"
     }
   ]
 }
