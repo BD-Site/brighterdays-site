@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-12-01T03:20+00:00",
+  "fetched": "2026-12-05T18:17+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -287,6 +287,24 @@
       "title": "🎤 BD Open Mic",
       "when": "Wed, Dec 9th • 6:00 PM EST - Wed, Dec 9th • 9:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1015277"
+    },
+    {
+      "start": "2026-12-10T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1016386",
+      "title": "🎵 Greg West & 🦞 Got Lobstah?",
+      "when": "Thu, Dec 10th • 6:00 PM EST - Thu, Dec 10th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1016386"
+    },
+    {
+      "start": "2026-12-11T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1016387",
+      "title": "🎶 Adam Christel",
+      "when": "Fri, Dec 11th • 6:00 PM EST - Fri, Dec 11th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1016387"
     }
   ]
 }
