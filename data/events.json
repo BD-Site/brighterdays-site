@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-12-05T18:17+00:00",
+  "fetched": "2026-12-10T05:07+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -305,6 +305,17 @@
       "title": "🎶 Adam Christel",
       "when": "Fri, Dec 11th • 6:00 PM EST - Fri, Dec 11th • 8:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1016387"
+    },
+    {
+      "start": "2026-12-13T12:00",
+      "trucks": [
+        "Brews"
+      ],
+      "musician": false,
+      "id": "1016957",
+      "title": "🚲 Bikes & Brews 🍻",
+      "when": "Sun, Dec 13th • 12:00 PM EST - Sun, Dec 13th • 1:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1016957"
     }
   ]
 }
