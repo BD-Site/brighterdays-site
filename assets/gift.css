@@ -17,7 +17,6 @@ a.nav-gift[aria-current="page"]{box-shadow:inset 0 0 0 2px #fff}
 .gift-actions{margin:1.15rem 0 .35rem}
 .gift-actions .btn{margin:0;text-decoration:none}
 .gift-balance{margin:.15rem 0 0}
-.gift-plastic{margin:.85rem 0 0}
 
 @media(min-width:860px){
   .gift-layout{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.5rem}
