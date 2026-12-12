@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-12-10T05:07+00:00",
+  "fetched": "2026-12-12T03:57+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -316,6 +316,46 @@
       "title": "🚲 Bikes & Brews 🍻",
       "when": "Sun, Dec 13th • 12:00 PM EST - Sun, Dec 13th • 1:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1016957"
+    },
+    {
+      "start": "2026-12-15T18:00",
+      "trucks": [
+        "Beer Share"
+      ],
+      "musician": false,
+      "id": "1017356",
+      "title": "🍻 Beer Share",
+      "when": "Tue, Dec 15th • 6:00 PM EST - Tue, Dec 15th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1017356"
+    },
+    {
+      "start": "2026-12-16T18:30",
+      "trucks": [],
+      "musician": false,
+      "id": "1017357",
+      "title": "🎥 Christmas Movie Trivia",
+      "when": "Wed, Dec 16th • 6:30 PM EST - Wed, Dec 16th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1017357"
+    },
+    {
+      "start": "2026-12-17T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1017358",
+      "title": "🎶 Carl August",
+      "when": "Thu, Dec 17th • 6:00 PM EST - Thu, Dec 17th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1017358"
+    },
+    {
+      "start": "2026-12-18T18:00",
+      "trucks": [
+        "Bella Vita"
+      ],
+      "musician": true,
+      "id": "1017359",
+      "title": "🎶 Greg West & 🍕 Bella Vita",
+      "when": "Fri, Dec 18th • 6:00 PM EST - Fri, Dec 18th • 8:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1017359"
     }
   ]
 }
