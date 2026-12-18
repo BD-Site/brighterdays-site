@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-12-16T22:49+00:00",
+  "fetched": "2026-12-18T23:46+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -365,6 +365,15 @@
       "title": "🎅 Santa Comes to BD!",
       "when": "Sat, Dec 19th • 2:00 PM EST - Sat, Dec 19th • 4:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1024829"
+    },
+    {
+      "start": "2026-12-19T18:00",
+      "trucks": [],
+      "musician": false,
+      "id": "1025103",
+      "title": "⛳️ Cartin’ Tarpon Golf Cart Parade",
+      "when": "Sat, Dec 19th • 6:00 PM EST - Sat, Dec 19th • 7:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025103"
     }
   ]
 }
