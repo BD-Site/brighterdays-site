@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-12-23T00:51+00:00",
+  "fetched": "2026-12-24T00:33+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -395,12 +395,10 @@
     },
     {
       "start": "2026-12-23T18:00",
-      "trucks": [
-        "StreetDogz"
-      ],
+      "trucks": [],
       "musician": true,
       "id": "1025489",
-      "title": "🎵 Greg West & 🌭 StreetDogz",
+      "title": "🎵 Greg West",
       "when": "Wed, Dec 23rd • 6:00 PM EST - Wed, Dec 23rd • 9:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025489"
     },
