@@ -1,6 +1,6 @@
 {
   "source": "https://untappd.com/v/brighter-days-brewing-company/10061420/events",
-  "fetched": "2026-12-24T00:33+00:00",
+  "fetched": "2026-12-28T20:57+00:00",
   "events": [
     {
       "start": "2026-10-14T18:00",
@@ -419,6 +419,42 @@
       "title": "🎅 Christmas Day",
       "when": "Fri, Dec 25th • 1:00 PM EST - Fri, Dec 25th • 6:00 PM EST",
       "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025491"
+    },
+    {
+      "start": "2026-12-31T12:00",
+      "trucks": [],
+      "musician": false,
+      "id": "1025958",
+      "title": "🎆 NYE (12-5)",
+      "when": "Thu, Dec 31st • 12:00 PM EST - Thu, Dec 31st • 5:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025958"
+    },
+    {
+      "start": "2027-01-01T12:00",
+      "trucks": [],
+      "musician": false,
+      "id": "1025959",
+      "title": "🎇 NYD (12-5)",
+      "when": "Fri, Jan 1st • 12:00 PM EST - Fri, Jan 1st • 5:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025959"
+    },
+    {
+      "start": "2027-01-03T10:00",
+      "trucks": [],
+      "musician": false,
+      "id": "1025960",
+      "title": "🧘 Yoga & Beer",
+      "when": "Sun, Jan 3rd • 10:00 AM EST - Sun, Jan 3rd • 11:00 AM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025960"
+    },
+    {
+      "start": "2027-01-06T18:00",
+      "trucks": [],
+      "musician": true,
+      "id": "1025961",
+      "title": "🎤 BD Open Mic",
+      "when": "Wed, Jan 6th • 6:00 PM EST - Wed, Jan 6th • 9:00 PM EST",
+      "url": "https://untappd.com/v/brighter-days-brewing-company/10061420/event/1025961"
     }
   ]
 }
