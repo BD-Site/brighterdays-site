@@ -17,6 +17,7 @@ a.nav-gift[aria-current="page"]{box-shadow:inset 0 0 0 2px #fff}
 .gift-actions{margin:1.15rem 0 .35rem}
 .gift-actions .btn{margin:0;text-decoration:none}
 .gift-balance{margin:.15rem 0 0}
+.gift-plastic{margin:.85rem 0 0;max-width:40rem}
 
 @media(min-width:860px){
   .gift-layout{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.5rem}
@@ -32,6 +33,7 @@ a.nav-gift[aria-current="page"]{box-shadow:inset 0 0 0 2px #fff}
   .s-gift .gift-amounts{margin-bottom:.5rem;gap:.4rem}
   .s-gift .gift-amounts li{min-width:3.5rem;padding:.28rem .6rem}
   .s-gift .gift-actions{margin:.6rem 0 .15rem}
+  .s-gift .gift-plastic{margin-top:.5rem;font-size:.95rem;line-height:1.35}
 }
 @media(max-width:760px) and (max-height:720px){
   .s-gift{padding:.45rem .85rem .3rem}
@@ -43,6 +45,7 @@ a.nav-gift[aria-current="page"]{box-shadow:inset 0 0 0 2px #fff}
   .s-gift .gift-amounts{margin-bottom:.25rem}
   .s-gift .gift-amounts li{padding:.2rem .5rem}
   .s-gift .gift-actions{margin:.3rem 0 .05rem}
+  .s-gift .gift-plastic{margin-top:.35rem;font-size:.88rem;line-height:1.3}
 }
 /* Keep the header on one line once the Gift Cards button is in it. */
 @media(min-width:821px) and (max-width:960px){
